@@ -1,6 +1,5 @@
 import logo from "./logo.png";
 import logos from "./logos-whatsapp.jpg";
-import backgrnd from "./Background.jpg";
 import chtg from "./img1.jpg";
 import chat from "./img2.jpg";
 import "./App.css";
